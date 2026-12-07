@@ -1,0 +1,40 @@
+{"facility_id": "F-001", "name": "CHU Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 931, "latitude": 33.64476, "longitude": -7.60663}
+{"facility_id": "F-002", "name": "Hôpital Régional Casablanca 1", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 212, "latitude": 33.50469, "longitude": -7.58406}
+{"facility_id": "F-003", "name": "Hôpital Régional Casablanca 2", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 293, "latitude": 33.58635, "longitude": -7.52425}
+{"facility_id": "F-004", "name": "Clinique Casablanca 1", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 67, "latitude": 33.4991, "longitude": -7.60042}
+{"facility_id": "F-005", "name": "Clinique Casablanca 2", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 48, "latitude": 33.53161, "longitude": -7.58163}
+{"facility_id": "F-006", "name": "Clinique Casablanca 3", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 47, "latitude": 33.6254, "longitude": -7.64999}
+{"facility_id": "F-007", "name": "Clinique Casablanca 4", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 68, "latitude": 33.594, "longitude": -7.57652}
+{"facility_id": "F-008", "name": "Centre de Santé Casablanca 1", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 11, "latitude": 33.58544, "longitude": -7.60633}
+{"facility_id": "F-009", "name": "Centre de Santé Casablanca 2", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 17, "latitude": 33.50055, "longitude": -7.53245}
+{"facility_id": "F-010", "name": "Centre de Santé Casablanca 3", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 19, "latitude": 33.56016, "longitude": -7.58329}
+{"facility_id": "F-011", "name": "CHU Rabat", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CHU", "beds": 1184, "latitude": 33.99026, "longitude": -6.79102}
+{"facility_id": "F-012", "name": "Hôpital Régional Rabat 1", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 246, "latitude": 33.95739, "longitude": -6.83021}
+{"facility_id": "F-013", "name": "Hôpital Régional Rabat 2", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 248, "latitude": 34.00048, "longitude": -6.83396}
+{"facility_id": "F-014", "name": "Clinique Rabat 1", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 48, "latitude": 34.0312, "longitude": -6.82256}
+{"facility_id": "F-015", "name": "Clinique Rabat 2", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 103, "latitude": 34.04976, "longitude": -6.85319}
+{"facility_id": "F-016", "name": "Clinique Rabat 3", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 80, "latitude": 34.0154, "longitude": -6.77385}
+{"facility_id": "F-017", "name": "Clinique Rabat 4", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 86, "latitude": 33.98886, "longitude": -6.7945}
+{"facility_id": "F-018", "name": "Centre de Santé Rabat 1", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 32, "latitude": 34.06567, "longitude": -6.9085}
+{"facility_id": "F-019", "name": "Centre de Santé Rabat 2", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 19, "latitude": 34.02493, "longitude": -6.78158}
+{"facility_id": "F-020", "name": "Centre de Santé Rabat 3", "city": "Rabat", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 33, "latitude": 34.01271, "longitude": -6.82417}
+{"facility_id": "F-021", "name": "CHU Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CHU", "beds": 674, "latitude": 31.56839, "longitude": -7.9942}
+{"facility_id": "F-022", "name": "Hôpital Régional Marrakech 1", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 393, "latitude": 31.60423, "longitude": -7.91178}
+{"facility_id": "F-023", "name": "Hôpital Régional Marrakech 2", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 307, "latitude": 31.55577, "longitude": -7.95419}
+{"facility_id": "F-024", "name": "Clinique Marrakech 1", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 111, "latitude": 31.64118, "longitude": -7.92102}
+{"facility_id": "F-025", "name": "Clinique Marrakech 2", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 80, "latitude": 31.60392, "longitude": -8.00507}
+{"facility_id": "F-026", "name": "Clinique Marrakech 3", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 103, "latitude": 31.64228, "longitude": -7.98811}
+{"facility_id": "F-027", "name": "Clinique Marrakech 4", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 51, "latitude": 31.70065, "longitude": -7.98524}
+{"facility_id": "F-028", "name": "Centre de Santé Marrakech 1", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 31, "latitude": 31.5599, "longitude": -7.94411}
+{"facility_id": "F-029", "name": "Centre de Santé Marrakech 2", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 19, "latitude": 31.65304, "longitude": -7.9022}
+{"facility_id": "F-030", "name": "Centre de Santé Marrakech 3", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 36, "latitude": 31.6208, "longitude": -7.94644}
+{"facility_id": "F-031", "name": "CHU Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CHU", "beds": 955, "latitude": 35.68311, "longitude": -5.84013}
+{"facility_id": "F-032", "name": "Hôpital Régional Tanger 1", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 243, "latitude": 35.77725, "longitude": -5.83501}
+{"facility_id": "F-033", "name": "Hôpital Régional Tanger 2", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 255, "latitude": 35.80242, "longitude": -5.89331}
+{"facility_id": "F-034", "name": "Clinique Tanger 1", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 71, "latitude": 35.74316, "longitude": -5.76731}
+{"facility_id": "F-035", "name": "Clinique Tanger 2", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 103, "latitude": 35.69239, "longitude": -5.84213}
+{"facility_id": "F-036", "name": "Clinique Tanger 3", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 110, "latitude": 35.72395, "longitude": -5.89209}
+{"facility_id": "F-037", "name": "Clinique Tanger 4", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 95, "latitude": 35.81774, "longitude": -5.86945}
+{"facility_id": "F-038", "name": "Centre de Santé Tanger 1", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 23, "latitude": 35.83733, "longitude": -5.80476}
+{"facility_id": "F-039", "name": "Centre de Santé Tanger 2", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 22, "latitude": 35.83274, "longitude": -5.88985}
+{"facility_id": "F-040", "name": "Centre de Santé Tanger 3", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 15, "latitude": 35.70371, "longitude": -5.80864}
