@@ -57,5 +57,5 @@ docker compose exec jupyter /opt/spark/bin/spark-shell --master spark://spark-ma
 - Part 2: `03` DAG and stages of the RDD job
 - Part 3: `04` Spark UI jobs, `15`-`19` SQL plan (BroadcastHashJoin, shuffle), `22` `explain(True)`
 - Part 4: `05`, `06` console micro-batches, `07` Bronze JSON files, `08` complete-mode counts
-- Part 5: `09` Silver Parquet, `10` Delta Gold + `DESCRIBE HISTORY` + late events dropped, `20` lake layers, `21` restart offsets and consumer groups
+- Part 5: `09` Silver Parquet, `10` Delta Gold + `DESCRIBE HISTORY` + late events dropped, `20` lake layers, `21` restart offsets, `23` consumer groups (empty: Spark keeps its offsets in the checkpoint)
 - Part 6: `11` graph model and transfers between groups, `12` GraphFrames motifs and degrees, `13` GraphX, `14` Parquet exports (`work/graph_ghtnord.png`: sub-graph picture)
